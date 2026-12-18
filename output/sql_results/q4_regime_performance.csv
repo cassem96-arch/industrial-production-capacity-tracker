@@ -1,0 +1,19 @@
+series_id,series_name,regime,obs_count,avg_value,avg_change,avg_abs_change,unusual_moves
+INDPRO,Industrial Production (Total),Low,12,100.3776,-0.001785,0.003606,2.0
+INDPRO,Industrial Production (Total),Medium,11,101.1816,-3e-06,0.003316,0.0
+INDPRO,Industrial Production (Total),High,12,100.9247,0.003518,0.003907,1.0
+IPMAN,Manufacturing Production,Low,12,99.7114,-0.002111,0.004168,2.0
+IPMAN,Manufacturing Production,Medium,11,100.5563,6.1e-05,0.003165,0.0
+IPMAN,Manufacturing Production,High,12,100.3951,0.003403,0.00428,0.0
+IPMINE,Mining Production,Low,12,105.1816,-0.001159,0.011706,4.0
+IPMINE,Mining Production,Medium,11,106.1498,-0.000853,0.008047,2.0
+IPMINE,Mining Production,High,12,105.3134,0.005393,0.009369,1.0
+IPUTIL,Utilities Production,Low,12,102.6567,0.000954,0.014998,1.0
+IPUTIL,Utilities Production,Medium,11,103.3787,0.00127,0.017242,3.0
+IPUTIL,Utilities Production,High,12,102.3267,0.00351,0.018182,1.0
+MCUMFN,Manufacturing Capacity Util.,Low,12,76.4061,-0.205783,0.328233,2.0
+MCUMFN,Manufacturing Capacity Util.,Medium,11,76.914,-0.046245,0.232027,0.0
+MCUMFN,Manufacturing Capacity Util.,High,12,77.1008,0.227767,0.303483,0.0
+TCU,Total Capacity Utilization,Low,12,76.5189,-0.205942,0.307108,2.0
+TCU,Total Capacity Utilization,Medium,11,76.9254,-0.079673,0.247909,1.0
+TCU,Total Capacity Utilization,High,12,77.3071,0.212092,0.254825,1.0

@@ -1,0 +1,19 @@
+series_id,series_name,year,total_unusual,up_flags,down_flags
+INDPRO,Industrial Production (Total),2024,1.0,0.0,1.0
+INDPRO,Industrial Production (Total),2025,0.0,0.0,0.0
+INDPRO,Industrial Production (Total),2026,2.0,2.0,0.0
+IPMAN,Manufacturing Production,2024,1.0,0.0,1.0
+IPMAN,Manufacturing Production,2025,1.0,0.0,1.0
+IPMAN,Manufacturing Production,2026,0.0,0.0,0.0
+IPMINE,Mining Production,2024,3.0,2.0,1.0
+IPMINE,Mining Production,2025,1.0,0.0,1.0
+IPMINE,Mining Production,2026,3.0,2.0,1.0
+IPUTIL,Utilities Production,2024,1.0,1.0,0.0
+IPUTIL,Utilities Production,2025,2.0,2.0,0.0
+IPUTIL,Utilities Production,2026,2.0,1.0,1.0
+MCUMFN,Manufacturing Capacity Util.,2024,1.0,0.0,1.0
+MCUMFN,Manufacturing Capacity Util.,2025,1.0,0.0,1.0
+MCUMFN,Manufacturing Capacity Util.,2026,0.0,0.0,0.0
+TCU,Total Capacity Utilization,2024,1.0,0.0,1.0
+TCU,Total Capacity Utilization,2025,0.0,0.0,0.0
+TCU,Total Capacity Utilization,2026,3.0,2.0,1.0

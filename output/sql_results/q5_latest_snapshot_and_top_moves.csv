@@ -1,0 +1,11 @@
+date_str,series_id,series_name,value,period_change,move_direction,trend_state,regime,is_unusual
+2024-01-01,INDPRO,Industrial Production (Total),99.1395,-0.010813,Down,Downtrend,Low,True
+2024-07-01,INDPRO,Industrial Production (Total),99.8015,-0.009438,Down,Uptrend,Medium,False
+2024-12-01,INDPRO,Industrial Production (Total),100.1684,0.008314,Up,Downtrend,Medium,False
+2024-02-01,INDPRO,Industrial Production (Total),99.9593,0.008269,Up,Downtrend,High,False
+2026-02-01,INDPRO,Industrial Production (Total),101.0208,0.006856,Up,Uptrend,Low,True
+2025-02-01,INDPRO,Industrial Production (Total),100.8885,0.005866,Up,Uptrend,High,False
+2024-09-01,INDPRO,Industrial Production (Total),99.6301,-0.005788,Down,Downtrend,Low,False
+2026-09-01,INDPRO,Industrial Production (Total),102.8173,0.005686,Up,Uptrend,High,True
+2024-05-01,INDPRO,Industrial Production (Total),100.6152,0.005481,Up,Uptrend,High,False
+2026-04-01,INDPRO,Industrial Production (Total),101.6393,0.004745,Up,Uptrend,Medium,False

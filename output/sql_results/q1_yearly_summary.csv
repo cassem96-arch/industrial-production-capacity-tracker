@@ -1,0 +1,19 @@
+series_id,series_name,year,obs_count,min_value,avg_value,max_value,unusual_moves
+INDPRO,Industrial Production (Total),2024,12,99.1395,99.9435,100.7524,1.0
+INDPRO,Industrial Production (Total),2025,12,100.3001,100.7842,101.2766,0.0
+INDPRO,Industrial Production (Total),2026,11,100.3329,101.8085,102.8173,2.0
+IPMAN,Manufacturing Production,2024,12,98.6659,99.5432,100.2421,1.0
+IPMAN,Manufacturing Production,2025,12,99.148,100.0309,100.6831,1.0
+IPMAN,Manufacturing Production,2026,11,99.6,101.1372,102.1003,0.0
+IPMINE,Mining Production,2024,12,100.7734,103.7517,105.1758,3.0
+IPMINE,Mining Production,2025,12,103.3453,105.5003,106.4964,1.0
+IPMINE,Mining Production,2026,11,104.5778,107.5058,109.1451,3.0
+IPUTIL,Utilities Production,2024,12,96.2702,100.297,102.3158,1.0
+IPUTIL,Utilities Production,2025,12,100.9902,103.4754,107.216,2.0
+IPUTIL,Utilities Production,2026,11,102.5287,104.6998,109.2836,2.0
+MCUMFN,Manufacturing Capacity Util.,2024,12,75.9118,76.679,77.3091,1.0
+MCUMFN,Manufacturing Capacity Util.,2025,12,76.1789,76.7537,77.259,1.0
+MCUMFN,Manufacturing Capacity Util.,2026,11,76.189,76.995,77.4012,0.0
+TCU,Total Capacity Utilization,2024,12,76.2877,77.0094,77.6923,1.0
+TCU,Total Capacity Utilization,2025,12,76.3729,76.9062,77.2639,0.0
+TCU,Total Capacity Utilization,2026,11,76.1551,76.8276,77.301,3.0

@@ -1,0 +1,78 @@
+{
+  "source": "Federal Reserve Bank of St. Louis, FRED",
+  "download_pattern": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES_ID>",
+  "series": [
+    {
+      "series_id": "INDPRO",
+      "name": "Industrial Production (Total)",
+      "frequency": "Monthly, index 2017=100",
+      "url": "https://fred.stlouisfed.org/series/INDPRO",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1919-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 1295,
+      "sha256": "18803ae0a322197e7b0f5a4514f665a2779170a7a3ecbb67182d286d0bfbeadc"
+    },
+    {
+      "series_id": "IPMAN",
+      "name": "Manufacturing Production",
+      "frequency": "Monthly, index 2017=100",
+      "url": "https://fred.stlouisfed.org/series/IPMAN",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IPMAN",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1972-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 659,
+      "sha256": "72da348c027c5756dde48f14de12f43b900b967d5494d4096842960d43360d8b"
+    },
+    {
+      "series_id": "IPMINE",
+      "name": "Mining Production",
+      "frequency": "Monthly, index 2017=100",
+      "url": "https://fred.stlouisfed.org/series/IPMINE",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IPMINE",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1919-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 1295,
+      "sha256": "3b8958e70008986c7518db3a3493b6fb5e14d47c3ddebf007f5668440725e289"
+    },
+    {
+      "series_id": "IPUTIL",
+      "name": "Utilities Production",
+      "frequency": "Monthly, index 2017=100",
+      "url": "https://fred.stlouisfed.org/series/IPUTIL",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IPUTIL",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1939-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 1055,
+      "sha256": "3fcd1302af08d984fde8c4d23c1b2fbc6750139c010b6eba5dffef83421e558d"
+    },
+    {
+      "series_id": "TCU",
+      "name": "Total Capacity Utilization",
+      "frequency": "Monthly, percent of capacity",
+      "url": "https://fred.stlouisfed.org/series/TCU",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TCU",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1967-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 719,
+      "sha256": "94c860bef7f79989960a60848eb2afc9039db16fd26e9cf13e1ff20a357391d1"
+    },
+    {
+      "series_id": "MCUMFN",
+      "name": "Manufacturing Capacity Util.",
+      "frequency": "Monthly, percent of capacity",
+      "url": "https://fred.stlouisfed.org/series/MCUMFN",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MCUMFN",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1972-01-01",
+      "last_observation": "2026-11-01",
+      "rows": 659,
+      "sha256": "54166f0bd650ea518fbdc5be311e3c0a53cdbdb7448baf33fb781b27445f59de"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+series_id,series_name,period_min,period_max,worst_drawdown,worst_drawdown_date
+INDPRO,Industrial Production (Total),99.1395,102.8173,-0.014062,2024-10-01
+IPMAN,Manufacturing Production,98.6659,102.1003,-0.015724,2024-10-01
+IPMINE,Mining Production,100.7734,109.1451,-0.018276,2026-10-01
+IPUTIL,Utilities Production,96.2702,109.2836,-0.061811,2026-11-01
+MCUMFN,Manufacturing Capacity Util.,75.9118,77.4012,-1.3973,2024-10-01
+TCU,Total Capacity Utilization,76.1551,77.6923,-1.5372,2026-01-01

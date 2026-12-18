@@ -1,0 +1,31 @@
+{
+  "cleaning": {
+    "frequency": "monthly",
+    "warmup_start": "2023-01-01",
+    "analysis_start": "2024-01-01",
+    "common_end_date": "2026-11-01",
+    "rows_loaded": 47,
+    "holiday_rows_dropped": 0,
+    "partial_rows_after_end_dropped": 0,
+    "leading_na_rows_dropped": 0,
+    "ffill_counts": {
+      "INDPRO": 0,
+      "IPMAN": 0,
+      "IPMINE": 0,
+      "IPUTIL": 0,
+      "TCU": 0,
+      "MCUMFN": 0
+    },
+    "total_ffilled_cells": 0,
+    "rows_kept_with_warmup": 47,
+    "obs_in_window": 35,
+    "missing_values_remaining": 0
+  },
+  "regime_cuts": {
+    "regime_series": "TCU",
+    "regime_label": "Total Capacity Utilization",
+    "q33": 76.831,
+    "q67": 77.0798
+  },
+  "primary_series": "INDPRO"
+}

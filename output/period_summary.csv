@@ -1,0 +1,7 @@
+series_id,series_name,unit,change_kind,start_value,latest_value,total_change,min_value,min_date,max_value,max_date,max_drawdown,max_drawdown_date,unusual_days,latest_trend,latest_ma_short,latest_ma_long
+INDPRO,Industrial Production (Total),index,pct,100.2232,102.2902,0.020624,99.1395,2024-01-01,102.8173,2026-09-01,-0.014062,2024-10-01,3,Uptrend,102.5076,102.3271
+IPMAN,Manufacturing Production,index,pct,100.3155,101.9088,0.015883,98.6659,2024-10-01,102.1003,2026-10-01,-0.015724,2024-10-01,2,Uptrend,101.8993,101.6768
+IPMINE,Mining Production,index,pct,105.0439,109.1451,0.039043,100.7734,2024-01-01,109.1451,2026-11-01,-0.018276,2026-10-01,7,Downtrend,108.2203,108.3332
+IPUTIL,Utilities Production,index,pct,96.6251,102.5287,0.061098,96.2702,2024-02-01,109.2836,2026-09-01,-0.061811,2026-11-01,5,Uptrend,105.5568,105.1834
+TCU,Total Capacity Utilization,%,diff,77.4906,76.688,-0.8026,76.1551,2026-01-01,77.6923,2024-06-01,-1.5372,2026-01-01,4,Downtrend,76.9599,76.9819
+MCUMFN,Manufacturing Capacity Util.,%,diff,77.4137,77.1688,-0.2449,75.9118,2024-10-01,77.4012,2026-10-01,-1.3973,2024-10-01,2,Uptrend,77.2487,77.2089

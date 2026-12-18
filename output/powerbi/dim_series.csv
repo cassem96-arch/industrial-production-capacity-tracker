@@ -1,0 +1,7 @@
+series_id,series_name,unit,change_kind,frequency,is_primary,is_regime_indicator
+INDPRO,Industrial Production (Total),index,pct,"Monthly, index 2017=100",True,False
+IPMAN,Manufacturing Production,index,pct,"Monthly, index 2017=100",False,False
+IPMINE,Mining Production,index,pct,"Monthly, index 2017=100",False,False
+IPUTIL,Utilities Production,index,pct,"Monthly, index 2017=100",False,False
+TCU,Total Capacity Utilization,%,diff,"Monthly, percent of capacity",False,True
+MCUMFN,Manufacturing Capacity Util.,%,diff,"Monthly, percent of capacity",False,False
